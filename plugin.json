@@ -1,0 +1,7 @@
+{
+  "name": "cucumberian/a0lite_footer_clock",
+  "title": "Footer clock",
+  "description": "Shows the current time at the right edge of the hints row",
+  "version": "0.1.0",
+  "a0lite": ">=0.13"
+}
