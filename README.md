@@ -31,3 +31,5 @@ None. Turn the plugin off with `/plugins off cucumberian/a0lite_footer_clock`.
 ## License
 
 MIT
+
+[![A0 Lite Plugin](https://api.agent-zero.ai/lite/plugins/badge.svg?repo=cucumberian/a0lite-footer-clock)](https://www.agent-zero.ai/p/lite/plugins/?repo=cucumberian/a0lite-footer-clock)
